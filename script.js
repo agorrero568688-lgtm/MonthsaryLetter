@@ -25,8 +25,8 @@ const SETTINGS = {
   // Or type a fixed number instead, e.g. 56. The postmark date is startDate + this many months.
   monthsaryCount: "auto",
 
-  // Background song. Replace the file at assets/music/our-song.mp3 or change this path.
-  songSrc: "assets/music/our-song.mp3",
+  // Background song. Replace the file at assets/music/with-a-smile-instrumental.mp3 or change this path.
+  songSrc: "assets/music/with-a-smile-instrumental.mp3",
 
   // What you have planned for your date (appears on the "A date?" ticket)
   datePlan: "Dinner & coffee this weekend"
@@ -516,7 +516,7 @@ function setupMusic() {
         updateMusicButton(true);
       } catch (error) {
         updateMusicButton(false);
-        showToast("Our song isn’t ready yet — add your MP3 at assets/music/our-song.mp3 ♪");
+        showToast("Our song isn’t ready yet — add your MP3 at assets/music/with-a-smile-instrumental.mp3 ♪");
       }
     } else {
       audio.pause();
@@ -529,7 +529,7 @@ function setupMusic() {
   audio.addEventListener("error", () => {
     if (hasTriedToPlay) {
       updateMusicButton(false);
-      showToast("Our song isn’t ready yet — add your MP3 at assets/music/our-song.mp3 ♪");
+      showToast("Our song isn’t ready yet — add your MP3 at assets/music/with-a-smile-instrumental.mp3 ♪");
     }
   });
 }
