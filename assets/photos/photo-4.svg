@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">One umbrella, two of us</title>
+  <desc id="desc">Two people walk close together beneath a rose-colored umbrella on a rainy street at dusk, lit by a glowing streetlamp.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e4f5c"/>
+      <stop offset="0.45" stop-color="#6c7f82"/>
+      <stop offset="0.78" stop-color="#b9aa96"/>
+      <stop offset="1" stop-color="#d8a98f"/>
+    </linearGradient>
+    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a5b60"/>
+      <stop offset="0.4" stop-color="#3b4a51"/>
+      <stop offset="1" stop-color="#2c3940"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe4a4" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#ffd182" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffca78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="umbrella" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e39a8c"/>
+      <stop offset="0.55" stop-color="#cd7572"/>
+      <stop offset="1" stop-color="#a9535e"/>
+    </linearGradient>
+    <linearGradient id="coatHim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3f5f66"/>
+      <stop offset="1" stop-color="#2d454e"/>
+    </linearGradient>
+    <linearGradient id="coatHer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e4b36f"/>
+      <stop offset="1" stop-color="#c48c4f"/>
+    </linearGradient>
+    <filter id="blur16" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="blur5" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="23" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <!-- rainy dusk sky -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <ellipse cx="430" cy="560" rx="310" ry="110" fill="#f7c39d" opacity="0.25" filter="url(#blur16)"/>
+
+  <!-- soft clouds -->
+  <g fill="#5c6e77" opacity="0.5">
+    <ellipse cx="200" cy="118" rx="150" ry="30"/>
+    <ellipse cx="640" cy="162" rx="140" ry="26"/>
+    <ellipse cx="460" cy="84" rx="110" ry="22"/>
+  </g>
+
+  <!-- distant city buildings -->
+  <g>
+    <rect x="-20" y="384" width="108" height="250" fill="#485a62"/>
+    <rect x="88" y="318" width="92" height="316" fill="#52656b"/>
+    <rect x="180" y="408" width="84" height="226" fill="#41535b"/>
+    <rect x="264" y="352" width="72" height="282" fill="#4b5e65"/>
+    <rect x="336" y="420" width="66" height="214" fill="#405159"/>
+    <rect x="566" y="390" width="88" height="244" fill="#45575f"/>
+    <rect x="654" y="332" width="96" height="302" fill="#50636a"/>
+    <rect x="750" y="376" width="70" height="258" fill="#42545c"/>
+    <!-- roof lines -->
+    <path d="M-20 384 H 88 M 88 318 H 180 M 180 408 H 264 M 264 352 H 336 M 566 390 H 654 M 654 332 H 750 M 750 376 H 820" stroke="#687b80" stroke-width="4" opacity="0.6"/>
+    <!-- antennas -->
+    <path d="M132 318 V 286 M 138 318 V 296 M 702 332 V 296" stroke="#3d4e56" stroke-width="3" stroke-linecap="round"/>
+    <!-- glowing windows -->
+    <g fill="#f8cf86">
+      <rect x="16" y="418" width="16" height="22" rx="2" opacity="0.65"/>
+      <rect x="48" y="454" width="16" height="22" rx="2" opacity="0.35"/>
+      <rect x="110" y="350" width="16" height="22" rx="2" opacity="0.78"/>
+      <rect x="142" y="350" width="16" height="22" rx="2" opacity="0.4"/>
+      <rect x="110" y="396" width="16" height="22" rx="2" opacity="0.46"/>
+      <rect x="142" y="442" width="16" height="22" rx="2" opacity="0.7"/>
+      <rect x="204" y="440" width="14" height="20" rx="2" opacity="0.5"/>
+      <rect x="234" y="484" width="14" height="20" rx="2" opacity="0.3"/>
+      <rect x="286" y="392" width="14" height="20" rx="2" opacity="0.68"/>
+      <rect x="312" y="430" width="14" height="20" rx="2" opacity="0.36"/>
+      <rect x="590" y="424" width="16" height="22" rx="2" opacity="0.6"/>
+      <rect x="620" y="468" width="16" height="22" rx="2" opacity="0.34"/>
+      <rect x="678" y="370" width="16" height="22" rx="2" opacity="0.8"/>
+      <rect x="710" y="410" width="16" height="22" rx="2" opacity="0.45"/>
+      <rect x="678" y="456" width="16" height="22" rx="2" opacity="0.55"/>
+      <rect x="768" y="420" width="16" height="22" rx="2" opacity="0.52"/>
+    </g>
+    <g fill="#2f3e46" opacity="0.45">
+      <rect x="16" y="458" width="16" height="22" rx="2"/><rect x="48" y="418" width="16" height="22" rx="2"/>
+      <rect x="110" y="440" width="16" height="22" rx="2"/><rect x="142" y="396" width="16" height="22" rx="2"/>
+      <rect x="204" y="484" width="14" height="20" rx="2"/><rect x="234" y="440" width="14" height="20" rx="2"/>
+      <rect x="286" y="434" width="14" height="20" rx="2"/><rect x="590" y="468" width="16" height="22" rx="2"/>
+      <rect x="620" y="424" width="16" height="22" rx="2"/><rect x="710" y="366" width="16" height="22" rx="2"/>
+      <rect x="744" y="414" width="16" height="22" rx="2"/><rect x="768" y="462" width="16" height="22" rx="2"/>
+    </g>
+    <!-- one striped awning -->
+    <g>
+      <path d="M96 562 H 176 L 188 588 H 86 Z" fill="#c77c78"/>
+      <path d="M112 562 L 104 588 M 136 562 L 132 588 M 160 562 L 162 588" stroke="#f4d9c8" stroke-width="7"/>
+      <rect x="98" y="588" width="86" height="74" fill="#2e3e46" opacity="0.55"/>
+      <rect x="110" y="600" width="26" height="40" rx="3" fill="#f7cc82" opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- street -->
+  <rect y="620" width="800" height="180" fill="url(#street)"/>
+  <path d="M0 626 H 800" stroke="#899590" stroke-width="5" opacity="0.35"/>
+  <path d="M0 670 H 800" stroke="#6c7c7f" stroke-width="2.5" opacity="0.28" stroke-dasharray="28 24"/>
+
+  <!-- streetlamp glow and warm light pool -->
+  <ellipse cx="172" cy="690" rx="285" ry="48" fill="#ffd185" opacity="0.16" filter="url(#blur16)"/>
+  <circle cx="172" cy="246" r="190" fill="url(#lampGlow)"/>
+  <path d="M145 252 L 199 252 L 430 686 L 20 686 Z" fill="#ffe0a0" opacity="0.075"/>
+
+  <!-- puddles -->
+  <g>
+    <ellipse cx="396" cy="724" rx="146" ry="25" fill="#60727a" opacity="0.55"/>
+    <ellipse cx="396" cy="724" rx="126" ry="18" fill="#e9b391" opacity="0.22"/>
+    <ellipse cx="396" cy="724" rx="82" ry="10" fill="#f7cd9c" opacity="0.2"/>
+    <ellipse cx="654" cy="696" rx="88" ry="15" fill="#5a6c74" opacity="0.55"/>
+    <ellipse cx="654" cy="696" rx="64" ry="9" fill="#f0bf95" opacity="0.2"/>
+    <ellipse cx="108" cy="748" rx="72" ry="13" fill="#586a72" opacity="0.5"/>
+    <g fill="none" stroke="#dce6e0" stroke-width="2" opacity="0.38">
+      <ellipse cx="354" cy="720" rx="26" ry="6"/><ellipse cx="432" cy="732" rx="34" ry="7"/><ellipse cx="390" cy="742" rx="16" ry="4"/>
+      <ellipse cx="640" cy="694" rx="20" ry="5"/><ellipse cx="102" cy="748" rx="22" ry="5"/>
+    </g>
+  </g>
+
+  <!-- streetlamp post -->
+  <g>
+    <ellipse cx="172" cy="658" rx="34" ry="9" fill="#1f2a31" opacity="0.5"/>
+    <path d="M156 650 H 188 L 184 624 H 160 Z" fill="#2d3a42"/>
+    <rect x="165" y="256" width="14" height="372" rx="7" fill="#2f3b43"/>
+    <rect x="168" y="260" width="4" height="360" rx="2" fill="#63757b" opacity="0.55"/>
+    <path d="M148 252 H 196 L 186 222 H 158 Z" fill="#2c3941"/>
+    <path d="M142 224 H 202 L 172 198 Z" fill="#2c3941"/>
+    <rect x="158" y="224" width="28" height="28" rx="5" fill="#ffdf9c"/>
+    <path d="M165 226 V 250 M 180 226 V 250 M 172 224 V 252" stroke="#b98452" stroke-width="2.5" opacity="0.65"/>
+    <path d="M152 192 H 192 M 160 200 H 184" stroke="#2c3941" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="172" cy="268" r="30" fill="#ffe2a1" opacity="0.4" filter="url(#blur5)"/>
+  </g>
+
+  <!-- background rain -->
+  <g fill="none" stroke="#e9f0ea" stroke-width="2.4" stroke-linecap="round" opacity="0.27">
+    <path d="M40 60 l -12 42 M 124 18 l -12 42 M 220 92 l -12 42 M 318 36 l -12 42 M 412 104 l -12 42 M 522 48 l -12 42 M 636 96 l -12 42 M 734 24 l -12 42 M 786 118 l -12 42"/>
+    <path d="M 82 194 l -12 42 M 178 148 l -12 42 M 266 212 l -12 42 M 360 160 l -12 42 M 468 228 l -12 42 M 574 176 l -12 42 M 680 236 l -12 42 M 760 186 l -12 42"/>
+    <path d="M 34 320 l -12 42 M 118 282 l -12 42 M 214 350 l -12 42 M 304 300 l -12 42 M 510 344 l -12 42 M 610 292 l -12 42 M 706 362 l -12 42 M 782 310 l -12 42"/>
+    <path d="M 54 442 l -12 42 M 238 470 l -12 42 M 326 436 l -12 42 M 664 470 l -12 42 M 742 426 l -12 42 M 710 550 l -12 42 M 66 566 l -12 42"/>
+    <path d="M 100 650 l -12 42 M 300 642 l -12 42 M 700 632 l -12 42 M 760 664 l -12 42"/>
+  </g>
+
+  <!-- shadows under the couple -->
+  <ellipse cx="426" cy="674" rx="98" ry="15" fill="#1e2930" opacity="0.45" filter="url(#blur5)"/>
+
+  <!-- him (left) -->
+  <g>
+    <!-- legs and shoes -->
+    <path d="M366 598 L 362 662 L 387 662 L 390 600 Z" fill="#2c3641"/>
+    <path d="M396 600 L 400 662 L 424 662 L 422 598 Z" fill="#27313b"/>
+    <path d="M356 660 H 389 Q 395 670 386 675 H 352 Q 348 666 356 660 Z" fill="#222b33"/>
+    <path d="M396 660 H 428 Q 434 670 426 675 H 394 Q 390 666 396 660 Z" fill="#1f2830"/>
+    <path d="M356 666 H 388 M 397 666 H 428" stroke="#5a6b72" stroke-width="2" opacity="0.5"/>
+    <!-- long coat -->
+    <path d="M352 496 C 358 482 372 474 390 474 C 408 474 424 484 428 498 L 437 607 Q 398 622 347 608 Z" fill="url(#coatHim)"/>
+    <path d="M390 478 V 610" stroke="#1e333c" stroke-width="2.5" opacity="0.55"/>
+    <path d="M358 520 C 372 528 412 528 428 520 M 356 574 H 434" fill="none" stroke="#6f8b90" stroke-width="2.5" opacity="0.35"/>
+    <path d="M354 500 C 350 540 349 574 349 602" fill="none" stroke="#739199" stroke-width="4" stroke-linecap="round" opacity="0.36"/>
+    <!-- back pocket hint -->
+    <path d="M360 580 H 388 V 600 Q 374 606 360 600 Z" fill="none" stroke="#223942" stroke-width="2.5" opacity="0.45"/>
+    <!-- arm around her (drawn later, after her coat) -->
+    <!-- head and hair -->
+    <circle cx="389" cy="454" r="24" fill="#e8b999"/>
+    <path d="M364 458 C 362 436 374 424 391 424 C 408 424 419 438 415 460 C 409 448 399 442 388 443 C 378 444 369 450 364 458 Z" fill="#2c2630"/>
+    <path d="M367 454 C 370 464 376 470 384 472 M 412 452 C 410 462 405 468 399 472" fill="none" stroke="#2c2630" stroke-width="7" stroke-linecap="round"/>
+    <path d="M376 434 C 386 428 400 430 408 438" fill="none" stroke="#514653" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- her (right, leaning close) -->
+  <g>
+    <!-- legs and ankle boots -->
+    <path d="M424 598 L 420 654 L 441 654 L 444 600 Z" fill="#33313d"/>
+    <path d="M450 600 L 453 654 L 474 654 L 472 598 Z" fill="#2c2a36"/>
+    <path d="M414 650 H 442 L 444 670 Q 440 676 432 674 L 410 668 Q 406 658 414 650 Z" fill="#3d3038"/>
+    <path d="M448 650 H 478 Q 484 660 478 670 L 452 674 Q 444 664 448 650 Z" fill="#3a2d35"/>
+    <path d="M418 662 L 440 665 M 454 663 L 478 660" stroke="#6d5860" stroke-width="2" opacity="0.6"/>
+    <!-- mustard coat -->
+    <path d="M416 514 C 422 502 434 496 446 496 C 458 496 468 504 472 518 L 490 604 Q 450 620 408 604 Z" fill="url(#coatHer)"/>
+    <path d="M446 500 V 612" stroke="#a9763f" stroke-width="2.5" opacity="0.55"/>
+    <path d="M420 530 Q 448 540 476 530 M 414 580 H 486" fill="none" stroke="#f5d49f" stroke-width="2.5" opacity="0.4"/>
+    <g fill="#7d5d3d">
+      <circle cx="448" cy="544" r="3.5"/><circle cx="448" cy="562" r="3.5"/><circle cx="448" cy="580" r="3.5"/>
+    </g>
+    <path d="M472 524 C 480 552 484 578 484 596" fill="none" stroke="#d09a58" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="484" cy="600" r="7.5" fill="#e8b999"/>
+    <!-- her hair, bun and ribbon -->
+    <circle cx="442" cy="478" r="22" fill="#2b2630"/>
+    <circle cx="466" cy="461" r="12" fill="#2b2630"/>
+    <path d="M430 490 C 434 504 448 510 460 504 C 452 502 444 494 442 486 Z" fill="#2b2630"/>
+    <path d="M425 486 C 434 498 448 506 460 502" fill="none" stroke="#514653" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <path d="M456 469 C 460 458 470 454 478 458" fill="none" stroke="#d98b8e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M476 456 C 482 450 487 451 489 456 C 484 456 482 460 482 464 Z" fill="#d98b8e"/>
+    <!-- his arm around her back -->
+    <path d="M423 502 C 446 516 462 532 472 548" fill="none" stroke="#35535c" stroke-width="18" stroke-linecap="round"/>
+    <path d="M427 504 C 446 516 460 530 468 542" fill="none" stroke="#759098" stroke-width="3.5" stroke-linecap="round" opacity="0.4"/>
+    <circle cx="474" cy="551" r="8.5" fill="#e8b999"/>
+    <!-- her hand holding his sleeve -->
+    <path d="M424 518 C 430 534 434 548 438 560" fill="none" stroke="#d8a35f" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="439" cy="563" r="7.5" fill="#e8b999"/>
+  </g>
+
+  <!-- umbrella pole and handle -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M430 286 L 416 566 C 415 592 390 596 389 576" stroke="#2d2a33" stroke-width="8"/>
+    <path d="M428 290 L 414 564" stroke="#7a6d77" stroke-width="2.5" opacity="0.55"/>
+  </g>
+  <!-- his arm holding the umbrella handle, and hand over the pole -->
+  <path d="M355 505 C 360 534 384 556 414 548" fill="none" stroke="#385861" stroke-width="17" stroke-linecap="round"/>
+  <path d="M359 510 C 365 534 385 550 408 546" fill="none" stroke="#7b979d" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <circle cx="415" cy="547" r="9" fill="#e8b999"/>
+
+  <!-- rose umbrella canopy -->
+  <g>
+    <ellipse cx="430" cy="452" rx="174" ry="22" fill="#8d4c56" opacity="0.25" filter="url(#blur5)"/>
+    <path d="M250 450 C 256 352 338 284 430 284 C 522 284 604 352 610 450 Q 580 420 550 450 Q 520 420 490 450 Q 460 420 430 450 Q 400 420 370 450 Q 340 420 310 450 Q 280 420 250 450 Z" fill="url(#umbrella)"/>
+    <!-- lighter panels -->
+    <path d="M250 450 C 256 352 338 284 430 284 C 392 330 346 394 310 450 Q 280 420 250 450 Z" fill="#ffd0bd" opacity="0.3"/>
+    <path d="M430 284 C 410 336 388 398 370 450 Q 400 420 430 450 Z" fill="#8e4652" opacity="0.28"/>
+    <path d="M430 284 C 468 332 506 394 550 450 Q 580 420 610 450 C 600 370 548 314 490 292 Z" fill="#ffd0bd" opacity="0.16"/>
+    <path d="M430 284 C 450 334 472 396 490 450 Q 460 420 430 450 Z" fill="#8e4652" opacity="0.2"/>
+    <!-- ribs -->
+    <g fill="none" stroke="#8e4652" stroke-width="3" opacity="0.55" stroke-linecap="round">
+      <path d="M430 286 C 392 326 350 388 310 450"/>
+      <path d="M430 286 C 410 336 388 398 370 450"/>
+      <path d="M430 286 V 450"/>
+      <path d="M430 286 C 450 336 472 398 490 450"/>
+      <path d="M430 286 C 468 326 510 388 550 450"/>
+    </g>
+    <!-- wet sheen -->
+    <path d="M262 428 C 272 354 336 300 408 289" fill="none" stroke="#ffe0ad" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+    <path d="M514 308 C 552 332 584 376 596 420" fill="none" stroke="#f6c5b4" stroke-width="4" stroke-linecap="round" opacity="0.32"/>
+    <g fill="#fff1d6" opacity="0.55">
+      <circle cx="336" cy="340" r="3"/><circle cx="384" cy="318" r="2.5"/><circle cx="470" cy="336" r="2.5"/><circle cx="524" cy="370" r="3"/><circle cx="558" cy="414" r="2.2"/><circle cx="298" cy="398" r="2.5"/>
+    </g>
+    <!-- top cap -->
+    <path d="M430 252 V 288" stroke="#2d2a33" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="430" cy="250" r="6" fill="#2d2a33"/>
+    <path d="M415 286 Q 430 274 445 286 Z" fill="#8e4652"/>
+    <!-- dripping tips -->
+    <g fill="#dbe9e6" opacity="0.75">
+      <path d="M550 452 C 546 464 546 470 550 473 C 555 470 555 464 550 452 Z"/>
+      <path d="M310 456 C 306 468 306 474 310 477 C 315 474 315 468 310 456 Z"/>
+      <path d="M610 456 C 606 466 606 472 610 475 C 615 472 615 466 610 456 Z"/>
+    </g>
+  </g>
+
+  <!-- foreground rain -->
+  <g fill="none" stroke="#f1f5ef" stroke-width="3" stroke-linecap="round" opacity="0.32">
+    <path d="M 160 80 l -18 60 M 548 132 l -18 60 M 704 52 l -18 60 M 282 262 l -18 60 M 642 312 l -18 60 M 90 410 l -18 60 M 734 458 l -18 60 M 156 584 l -18 60 M 664 610 l -18 60 M 330 716 l -18 60 M 578 734 l -18 60 M 752 700 l -18 60"/>
+  </g>
+  <!-- tiny rain splashes on the puddles -->
+  <g fill="none" stroke="#e8f1ed" stroke-width="2.2" stroke-linecap="round" opacity="0.45">
+    <path d="M332 714 q 6 -9 12 0 M 452 726 q 6 -9 12 0 M 636 688 q 6 -9 12 0 M 100 742 q 5 -8 10 0 M 548 758 q 6 -9 12 0"/>
+  </g>
+
+  <!-- warm lamp wash and paper grain -->
+  <rect width="800" height="800" fill="#ffca80" opacity="0.05"/>
+  <rect width="800" height="800" filter="url(#grain)" opacity="0.15" style="mix-blend-mode:multiply"/>
+</svg>

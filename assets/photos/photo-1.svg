@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Coffee for two</title>
+  <desc id="desc">Two coffee cups on a café table beside a croissant, with a sunny arched window behind them.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0cdb7"/>
+      <stop offset="1" stop-color="#dd9d85"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcefdc"/>
+      <stop offset="1" stop-color="#f6c9b7"/>
+    </linearGradient>
+    <radialGradient id="table" cx="50%" cy="30%" r="82%">
+      <stop offset="0" stop-color="#e2b393"/>
+      <stop offset="0.65" stop-color="#cc9675"/>
+      <stop offset="1" stop-color="#b57c5d"/>
+    </radialGradient>
+    <linearGradient id="cupRose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9a6a2"/>
+      <stop offset="1" stop-color="#c47579"/>
+    </linearGradient>
+    <linearGradient id="cupSage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#adbfa5"/>
+      <stop offset="1" stop-color="#7b9578"/>
+    </linearGradient>
+    <linearGradient id="saucer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbf3"/>
+      <stop offset="1" stop-color="#ead8c4"/>
+    </linearGradient>
+    <linearGradient id="croissant" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6cd81"/>
+      <stop offset="1" stop-color="#d28f48"/>
+    </linearGradient>
+    <filter id="blur10" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="blur4" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="5" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <!-- wall -->
+  <rect width="800" height="800" fill="url(#wall)"/>
+  <rect y="455" width="800" height="70" fill="#c88972" opacity="0.28"/>
+  <rect y="452" width="800" height="5" fill="#f7dcc9" opacity="0.5"/>
+
+  <!-- little framed heart print -->
+  <g transform="rotate(-4 142 218)">
+    <rect x="82" y="152" width="122" height="148" rx="4" fill="#a9654f" opacity="0.25" filter="url(#blur4)"/>
+    <rect x="78" y="144" width="122" height="148" rx="4" fill="#f9ecdb"/>
+    <rect x="90" y="156" width="98" height="124" fill="#f4d8ca"/>
+    <path d="M139 232 C 110 211 101 197 101 183 C 101 171 110 164 120 164 C 128 164 135 169 139 176 C 143 169 150 164 158 164 C 168 164 177 171 177 183 C 177 197 168 211 139 232 Z" fill="#c96f78"/>
+    <path d="M104 257 H 174" stroke="#c7a58c" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+    <rect x="133" y="140" width="12" height="14" rx="2" fill="#b97961" opacity="0.7"/>
+  </g>
+
+  <!-- shelf with a little plant on the right -->
+  <g>
+    <rect x="618" y="238" width="146" height="12" rx="6" fill="#a96950"/>
+    <rect x="630" y="248" width="8" height="20" rx="3" fill="#8d5743"/>
+    <rect x="744" y="248" width="8" height="20" rx="3" fill="#8d5743"/>
+    <path d="M660 238 C 656 214 672 202 677 188 C 682 204 695 214 690 238 Z" fill="#8ca083"/>
+    <path d="M675 196 C 655 180 660 160 666 150 C 678 164 684 180 675 196 Z" fill="#9eb195"/>
+    <path d="M678 196 C 690 176 708 172 716 174 C 708 190 694 200 678 198 Z" fill="#7f9577"/>
+    <path d="M648 222 C 636 212 632 198 635 188 C 646 196 653 208 648 222 Z" fill="#7f9577"/>
+    <path d="M665 238 L 670 210 Q 676 205 682 210 L 687 238 Z" fill="#d68c84"/>
+    <rect x="663" y="227" width="28" height="6" rx="3" fill="#c47a72" opacity="0.7"/>
+  </g>
+
+  <!-- arched window -->
+  <g>
+    <path d="M276 388 V 190 A 124 124 0 0 1 524 190 V 388 Z" fill="#b88267"/>
+    <path d="M288 382 V 192 A 112 112 0 0 1 512 192 V 382 Z" fill="url(#sky)"/>
+    <circle cx="433" cy="202" r="44" fill="#ffe6b0" opacity="0.95"/>
+    <circle cx="433" cy="202" r="72" fill="#ffe6b0" opacity="0.25" filter="url(#blur10)"/>
+    <g fill="#fffaf0" opacity="0.72">
+      <ellipse cx="347" cy="232" rx="36" ry="15"/>
+      <ellipse cx="375" cy="221" rx="25" ry="13"/>
+      <ellipse cx="325" cy="222" rx="18" ry="10"/>
+    </g>
+    <path d="M290 383 C 322 340 366 349 390 361 C 414 327 464 333 480 356 C 496 346 508 353 512 365 V 383 Z" fill="#d7a391" opacity="0.55"/>
+    <path d="M400 86 V 382 M 288 258 H 512" stroke="#f9eadb" stroke-width="9" fill="none"/>
+    <path d="M288 382 V 192 A 112 112 0 0 1 512 192 V 382" fill="none" stroke="#f9eadb" stroke-width="9"/>
+    <rect x="258" y="380" width="284" height="17" rx="8" fill="#f9eadb"/>
+    <rect x="270" y="397" width="260" height="8" rx="4" fill="#c99378" opacity="0.6"/>
+    <path d="M258 100 C 300 138 302 292 280 380 L 252 380 L 252 106 Z" fill="#f8dfd1" opacity="0.9"/>
+    <path d="M542 100 C 500 138 498 292 520 380 L 548 380 L 548 106 Z" fill="#f8dfd1" opacity="0.9"/>
+    <path d="M280 120 C 288 200 286 300 276 372 M 520 120 C 512 200 514 300 524 372" stroke="#e2b29d" stroke-width="3" fill="none" opacity="0.7"/>
+    <!-- tiny daisies on the sill -->
+    <g stroke="#8a9e7f" stroke-width="4" fill="none" stroke-linecap="round">
+      <path d="M340 380 C 336 356 344 340 332 324"/>
+      <path d="M344 380 C 350 360 352 344 364 332"/>
+      <path d="M338 380 C 332 366 324 356 320 350"/>
+    </g>
+    <g fill="#fff8e8">
+      <circle cx="332" cy="320" r="7"/><circle cx="341" cy="315" r="7"/><circle cx="335" cy="311" r="7"/><circle cx="327" cy="313" r="7"/><circle cx="332" cy="322" r="7"/>
+      <circle cx="366" cy="328" r="6"/><circle cx="374" cy="324" r="6"/><circle cx="368" cy="320" r="6"/><circle cx="361" cy="322" r="6"/><circle cx="366" cy="330" r="6"/>
+    </g>
+    <path d="M334 328 C 326 342 344 344 334 354 M 366 335 C 360 344 374 348 366 358" stroke="#93a787" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="332" cy="318" r="4" fill="#e4ad54"/>
+    <circle cx="367" cy="326" r="3.6" fill="#e4ad54"/>
+    <path d="M318 380 L 323 360 Q 331 355 339 360 L 344 380 Z" fill="#8ea082"/>
+  </g>
+
+  <!-- table -->
+  <ellipse cx="400" cy="740" rx="525" ry="315" fill="url(#table)"/>
+  <ellipse cx="400" cy="760" rx="506" ry="304" fill="none" stroke="#edc6a6" stroke-width="3" opacity="0.35"/>
+  <path d="M-20 604 C 180 520 610 520 820 604" fill="none" stroke="#b47d5d" stroke-width="4" opacity="0.3"/>
+  <path d="M30 720 C 220 660 590 660 780 730 M 80 664 C 270 610 540 610 730 670" fill="none" stroke="#ad7354" stroke-width="3" opacity="0.22" stroke-linecap="round"/>
+  <path d="M198 392 H 602 L 742 800 H 58 Z" fill="#fff3d4" opacity="0.12"/>
+
+  <!-- lace doily under the cups -->
+  <ellipse cx="400" cy="625" rx="348" ry="160" fill="#f9eddc" opacity="0.74"/>
+  <ellipse cx="400" cy="625" rx="330" ry="147" fill="none" stroke="#d58e86" stroke-width="3.5" stroke-dasharray="1 13" stroke-linecap="round" opacity="0.45"/>
+  <ellipse cx="400" cy="625" rx="306" ry="133" fill="none" stroke="#d58e86" stroke-width="2" stroke-dasharray="9 11" stroke-linecap="round" opacity="0.26"/>
+
+  <!-- plate with a croissant -->
+  <g>
+    <ellipse cx="400" cy="548" rx="122" ry="38" fill="#8d5d43" opacity="0.2" filter="url(#blur10)"/>
+    <ellipse cx="400" cy="538" rx="122" ry="36" fill="url(#saucer)"/>
+    <ellipse cx="400" cy="536" rx="96" ry="25" fill="none" stroke="#d9a6a0" stroke-width="3" opacity="0.65"/>
+    <g transform="translate(400 512)">
+      <ellipse cx="0" cy="15" rx="70" ry="16" fill="#9e663c" opacity="0.28" filter="url(#blur4)"/>
+      <path d="M-66 14 C -72 2 -54 -12 -32 -12 C -16 -22 16 -22 32 -12 C 54 -12 72 2 66 14 C 42 27 -42 27 -66 14 Z" fill="url(#croissant)"/>
+      <path d="M-50 -5 C -42 -15 -28 -16 -20 -8 M 50 -5 C 42 -15 28 -16 20 -8 M -18 -15 C -8 -19 8 -19 18 -15" fill="none" stroke="#f9dda2" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+      <path d="M-34 16 C -24 9 -24 -2 -34 -8 M 34 16 C 24 9 24 -2 34 -8 M 0 21 V -17" fill="none" stroke="#bd7d3f" stroke-width="3" opacity="0.55" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- rose cup (left) -->
+  <g transform="translate(232 566)">
+    <ellipse cx="0" cy="106" rx="128" ry="38" fill="#7a4a35" opacity="0.22" filter="url(#blur10)"/>
+    <ellipse cx="0" cy="92" rx="120" ry="38" fill="url(#saucer)"/>
+    <ellipse cx="0" cy="89" rx="85" ry="25" fill="none" stroke="#d99b98" stroke-width="3" opacity="0.6"/>
+    <path d="M-64 26 C -124 16 -134 76 -68 82" fill="none" stroke="#c57b7e" stroke-width="19" stroke-linecap="round"/>
+    <path d="M-64 26 C -118 22 -124 68 -72 77" fill="none" stroke="#e9aaa5" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-72 4 Q -66 88 0 95 Q 66 88 72 4 Z" fill="url(#cupRose)"/>
+    <path d="M-56 38 Q -46 76 -18 85" fill="none" stroke="#f7c9c3" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+    <ellipse cx="0" cy="4" rx="72" ry="20" fill="#f3c8bf"/>
+    <ellipse cx="0" cy="7" rx="62" ry="15" fill="#79503b"/>
+    <ellipse cx="-16" cy="3" rx="31" ry="6" fill="#9a6c50" opacity="0.5"/>
+    <path d="M0 14 C -4 7 -15 5 -14 -2 C -13 -8 -4 -8 0 -2 C 4 -8 13 -8 14 -2 C 15 5 4 7 0 14 Z" fill="#f8e6cf"/>
+    <g fill="none" stroke="#fff8ec" stroke-width="5" stroke-linecap="round" opacity="0.55" filter="url(#blur4)">
+      <path d="M-26 -24 C -38 -42 -14 -52 -26 -72 C -34 -84 -26 -96 -20 -102"/>
+      <path d="M2 -26 C -10 -46 14 -58 2 -80 C -4 -92 4 -100 8 -106"/>
+      <path d="M28 -22 C 18 -40 38 -50 28 -68"/>
+    </g>
+  </g>
+
+  <!-- sage cup (right) -->
+  <g transform="translate(568 582)">
+    <ellipse cx="0" cy="106" rx="128" ry="38" fill="#7a4a35" opacity="0.22" filter="url(#blur10)"/>
+    <ellipse cx="0" cy="92" rx="120" ry="38" fill="url(#saucer)"/>
+    <ellipse cx="0" cy="89" rx="85" ry="25" fill="none" stroke="#d99b98" stroke-width="3" opacity="0.6"/>
+    <path d="M64 26 C 124 16 134 76 68 82" fill="none" stroke="#7f987c" stroke-width="19" stroke-linecap="round"/>
+    <path d="M64 26 C 118 22 124 68 72 77" fill="none" stroke="#b3c6ab" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-72 4 Q -66 88 0 95 Q 66 88 72 4 Z" fill="url(#cupSage)"/>
+    <path d="M-56 38 Q -46 76 -18 85" fill="none" stroke="#d7e4d0" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+    <ellipse cx="0" cy="4" rx="72" ry="20" fill="#bfd0b7"/>
+    <ellipse cx="0" cy="7" rx="62" ry="15" fill="#76503c"/>
+    <ellipse cx="-16" cy="3" rx="31" ry="6" fill="#966b52" opacity="0.5"/>
+    <g fill="#f8e8d0" opacity="0.94">
+      <path d="M0 18 C -12 12 -16 5 -14 1 C -4 3 0 8 0 18 Z"/>
+      <path d="M0 18 C 12 12 16 5 14 1 C 4 3 0 8 0 18 Z"/>
+      <path d="M0 10 C -10 4 -12 -3 -9 -6 C -1 -4 0 2 0 10 Z"/>
+      <path d="M0 10 C 10 4 12 -3 9 -6 C 1 -4 0 2 0 10 Z"/>
+      <path d="M0 2 C -6 -3 -6 -9 0 -11 C 6 -9 6 -3 0 2 Z"/>
+    </g>
+    <g fill="none" stroke="#fff8ec" stroke-width="5" stroke-linecap="round" opacity="0.55" filter="url(#blur4)">
+      <path d="M-26 -24 C -38 -42 -14 -52 -26 -72 C -34 -84 -26 -96 -20 -102"/>
+      <path d="M2 -26 C -10 -46 14 -58 2 -80 C -4 -92 4 -100 8 -106"/>
+      <path d="M28 -22 C 18 -40 38 -50 28 -68"/>
+    </g>
+  </g>
+
+  <!-- tiny dish with two sugar cubes -->
+  <g transform="translate(400 720)">
+    <ellipse cx="0" cy="10" rx="86" ry="24" fill="#7a4a35" opacity="0.2" filter="url(#blur10)"/>
+    <ellipse cx="0" cy="0" rx="86" ry="26" fill="url(#saucer)"/>
+    <ellipse cx="0" cy="-1" rx="62" ry="17" fill="none" stroke="#d9a6a0" stroke-width="2.5" opacity="0.55"/>
+    <g transform="rotate(-9 -24 -20)">
+      <rect x="-42" y="-36" width="36" height="32" rx="6" fill="#fff7e9"/>
+      <rect x="-42" y="-36" width="36" height="10" rx="5" fill="#f3e3cb"/>
+      <path d="M-24 -24 C -33 -30 -38 -35 -33 -40 C -30 -42 -26 -40 -24 -37 C -22 -40 -18 -42 -15 -40 C -10 -35 -15 -30 -24 -24 Z" fill="#d88b8f" transform="translate(0 5) scale(.85)"/>
+    </g>
+    <g transform="rotate(11 20 -20)">
+      <rect x="4" y="-34" width="36" height="32" rx="6" fill="#fff7e9"/>
+      <rect x="4" y="-34" width="36" height="10" rx="5" fill="#f3e3cb"/>
+    </g>
+  </g>
+
+  <!-- a few scattered coffee beans and sparkles -->
+  <g fill="#7b4d36">
+    <ellipse cx="676" cy="726" rx="11" ry="7" transform="rotate(-24 676 726)"/>
+    <ellipse cx="706" cy="742" rx="10" ry="6" transform="rotate(18 706 742)" fill="#8d5a3f"/>
+    <ellipse cx="112" cy="690" rx="11" ry="7" transform="rotate(34 112 690)"/>
+    <path d="M670 726 C 674 722 679 722 683 724 M 700 742 C 704 739 709 739 712 742 M 106 686 C 110 686 114 688 116 692" fill="none" stroke="#4f2f21" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <g fill="#fff4dd" opacity="0.8">
+    <path d="M118 122 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 Z"/>
+    <path d="M686 140 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z"/>
+    <path d="M710 438 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5 Z"/>
+  </g>
+
+  <!-- warm light and paper grain -->
+  <rect width="800" height="800" fill="#ffdca8" opacity="0.06"/>
+  <rect width="800" height="800" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

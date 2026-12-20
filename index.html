@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Scrapbook — Happy 55th Monthsary</title>
+  <meta name="description" content="A little scrapbook of memories, reasons, and love notes for our 55th monthsary.">
+  <meta name="theme-color" content="#f4ead8">
+
+  <!-- Fonts: Dancing Script & Caveat (handwritten) + Quicksand (clean body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tells CSS that JavaScript is on (keeps everything usable if it is off). -->
+  <script>document.documentElement.classList.add('js');</script>
+  <noscript>
+    <style>
+      .intro { display: none !important; }
+      body.intro-open { overflow: auto !important; }
+    </style>
+  </noscript>
+</head>
+<body class="intro-open">
+
+  <a class="skip-link" href="#scrapbook">Skip to our scrapbook</a>
+
+  <!-- ==========================================================
+       ICON SPRITE — little drawings reused throughout the page
+       ========================================================== -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-heart-outline" viewBox="0 0 24 24">
+      <path d="M12 20.3l-1-.9C6.2 15 3.2 12.2 3.2 8.8 3.2 6.1 5.3 4 8 4c1.6 0 3.1.8 4 2 .9-1.2 2.4-2 4-2 2.7 0 4.8 2.1 4.8 4.8 0 3.4-3 6.2-7.8 10.6l-1 .9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24">
+      <path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-sprig" viewBox="0 0 120 160">
+      <path d="M62 156C60 118 66 68 58 12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M62 132c-22 0-36-13-40-30 22-1 36 10 40 30Z" fill="currentColor" opacity=".72"/>
+      <path d="M63 108c21-1 34-14 38-30-21-1-34 10-38 30Z" fill="currentColor" opacity=".52"/>
+      <path d="M62 82c-18-1-30-12-33-26 18-1 29 9 33 26Z" fill="currentColor" opacity=".68"/>
+      <path d="M62 58c16-1 26-11 29-24-16-1-26 8-29 24Z" fill="currentColor" opacity=".48"/>
+      <path d="M59 34c-11-1-18-8-20-17 11-1 18 6 20 17Z" fill="currentColor" opacity=".62"/>
+    </symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24">
+      <path d="M20 11a8 8 0 1 0-1.7 5.5M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-music" viewBox="0 0 24 24">
+      <path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="6.5" cy="18" r="2.6" fill="currentColor"/>
+      <circle cx="16.5" cy="16" r="2.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24">
+      <rect x="6" y="5" width="4.5" height="14" rx="2" fill="currentColor"/>
+      <rect x="13.5" y="5" width="4.5" height="14" rx="2" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M15.5 15.5L21 21M10.5 7.8v5.4M7.8 10.5h5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+      <path d="M12 4v16M6 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 20V4M6 10l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <!-- ==========================================================
+       1. OPENING ENVELOPE
+       The first thing she sees. Clicking "Open Card" reveals the scrapbook.
+       ========================================================== -->
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <svg viewBox="0 0 120 160" class="intro__sprig intro__sprig--tl" aria-hidden="true"><use href="#icon-sprig"/></svg>
+    <svg viewBox="0 0 120 160" class="intro__sprig intro__sprig--tr" aria-hidden="true"><use href="#icon-sprig"/></svg>
+    <svg viewBox="0 0 120 160" class="intro__sprig intro__sprig--bl" aria-hidden="true"><use href="#icon-sprig"/></svg>
+    <svg viewBox="0 0 120 160" class="intro__sprig intro__sprig--br" aria-hidden="true"><use href="#icon-sprig"/></svg>
+    <span class="tape tape--rose intro__tape intro__tape--left" aria-hidden="true"></span>
+    <span class="tape tape--sage intro__tape intro__tape--right" aria-hidden="true"></span>
+
+    <div class="intro__inner">
+      <p class="intro__eyebrow">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+        A little something I made for you
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+      </p>
+
+      <h1 class="intro__title" id="introTitle">
+        Happy <span data-fill="monthsaryOrdinal">55th</span> Monthsary,<br>
+        <span class="accent-wrap">
+          <span data-fill="girlfriendName">My Love</span>
+          <svg class="scribble" viewBox="0 0 240 18" preserveAspectRatio="none" aria-hidden="true"><path d="M5 11C48 3 86 16 126 8S198 3 235 10"/></svg></span>!
+      </h1>
+
+      <!-- Cute CSS-drawn envelope with a wax seal -->
+      <div class="envelope" id="envelope" aria-hidden="true">
+        <div class="envelope__back"></div>
+        <div class="envelope__letter">
+          <span class="envelope__letter-to">to my favorite person</span>
+          <svg viewBox="0 0 24 24" class="envelope__letter-heart"><use href="#icon-heart"/></svg>
+          <span class="envelope__letter-from">a whole lot of love inside</span>
+        </div>
+        <div class="envelope__front"></div>
+        <div class="envelope__flap"></div>
+        <span class="envelope__to">to: my favorite person</span>
+        <span class="envelope__from">sealed with love</span>
+        <div class="envelope__seal">
+          <span class="envelope__seal-num" data-fill="monthsaryCount">55</span>
+          <span class="envelope__seal-word">months</span>
+        </div>
+      </div>
+
+      <button class="btn btn--primary intro__btn" id="openCardBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg>
+        <span>Open Card</span>
+      </button>
+      <p class="intro__hint">Take your time — this was made just for you.</p>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       THE SCRAPBOOK
+       ========================================================== -->
+  <main class="scrapbook" id="scrapbook" aria-labelledby="heroTitle">
+
+    <!-- Top bar -->
+    <header class="topbar container">
+      <a class="brand" href="#scrapbook" aria-label="Our little scrapbook — back to top">
+        <span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg></span>
+        <span class="brand__name">our little scrapbook</span>
+      </a>
+      <nav class="topnav" aria-label="Scrapbook sections">
+        <a href="#counter">Our story</a>
+        <a href="#letter">The letter</a>
+        <a href="#memories">Memories</a>
+        <a href="#reasons">Reasons</a>
+        <a href="#date">A date?</a>
+        <a href="#always">Forever</a>
+      </nav>
+    </header>
+
+    <!-- Cover / welcome -->
+    <section class="hero container" aria-labelledby="heroTitle">
+      <svg viewBox="0 0 120 160" class="hero__sprig hero__sprig--left" aria-hidden="true"><use href="#icon-sprig"/></svg>
+      <svg viewBox="0 0 120 160" class="hero__sprig hero__sprig--right" aria-hidden="true"><use href="#icon-sprig"/></svg>
+      <span class="hero__badge" aria-hidden="true">est.<br><strong data-fill="startYear">2022</strong></span>
+
+      <p class="eyebrow"><span aria-hidden="true">✦</span> Our little scrapbook <span class="eyebrow__dot">•</span> Vol. <span data-fill="monthsaryCount">55</span></p>
+      <h1 class="hero__title" id="heroTitle" tabindex="-1">
+        <span data-fill="monthsaryWord">Fifty-five</span> months of
+        <span class="accent-wrap">
+          <span class="accent-script">us</span>
+          <svg class="scribble" viewBox="0 0 240 18" preserveAspectRatio="none" aria-hidden="true"><path d="M5 11C48 3 86 16 126 8S198 3 235 10"/></svg>
+        </span>
+      </h1>
+      <p class="hero__lead">
+        A pocketful of favorite days, soft memories, and all the little reasons you make my world brighter — tucked into one place, just for you, <span data-fill="girlfriendName">My Love</span>.
+      </p>
+      <div class="hero__meta">
+        <span class="hero__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg> Est. <span data-fill="startDateLong">April 21, 2022</span></span>
+        <span class="hero__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg> Still choosing you, every day</span>
+      </div>
+      <a class="hero__scroll" href="#counter" aria-label="Scroll to our story by the numbers">
+        <span>scroll a little closer</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-down"/></svg>
+      </a>
+    </section>
+
+    <!-- 2. LIVE "TOGETHER FOR" COUNTER -->
+    <section class="section section--counter container" id="counter" aria-labelledby="counterTitle">
+      <div class="counter-card reveal">
+        <span class="tape tape--honey counter-card__tape" aria-hidden="true"></span>
+        <div class="counter-card__head">
+          <p class="eyebrow eyebrow--rose">Our story, by the numbers</p>
+          <h2 class="counter-card__title" id="counterTitle">Together for…</h2>
+          <p class="counter-card__sub">Ever since <span data-fill="startDateLong">April 21, 2022</span> — and every second since.</p>
+        </div>
+
+        <!-- The numbers are updated every second by script.js -->
+        <div class="counter-grid" id="togetherCounter" role="timer" aria-live="off" aria-label="How long we have been together">
+          <div class="counter-unit">
+            <span class="counter-value" id="countYears">02</span>
+            <span class="counter-label" id="labelYears">years</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="countMonths">10</span>
+            <span class="counter-label" id="labelMonths">months</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="countDays">00</span>
+            <span class="counter-label" id="labelDays">days</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="countHours">00</span>
+            <span class="counter-label" id="labelHours">hours</span>
+          </div>
+        </div>
+
+        <p class="counter-foot" id="counterFoot">That’s 1,034 days of us — and counting.</p>
+        <p class="sr-only" id="counterSummary">We have been together for 2 years, 10 months, 0 days, and 0 hours.</p>
+        <svg class="counter-card__doodle" viewBox="0 0 120 44" aria-hidden="true">
+          <path d="M6 24c14-16 26 12 40-2s24 10 38-2 22 6 30 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M60 36c-7-5-12-9-9-14 3-4 7-2 9 1 2-3 6-5 9-1 3 5-2 9-9 14z" fill="currentColor"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3. FLIP POSTCARD LETTER -->
+    <section class="section section--sage" id="letter" aria-labelledby="letterTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg> A note straight from my heart</p>
+          <h2 class="section-title" id="letterTitle">A letter, sealed with love</h2>
+          <p class="section-sub">Go on — flip the postcard over and read what I wrote for you.</p>
+        </header>
+
+        <div class="postcard-wrap reveal">
+          <svg viewBox="0 0 120 160" class="letter-sprig letter-sprig--left" aria-hidden="true"><use href="#icon-sprig"/></svg>
+          <svg viewBox="0 0 120 160" class="letter-sprig letter-sprig--right" aria-hidden="true"><use href="#icon-sprig"/></svg>
+          <span class="tape tape--rose postcard__tape" aria-hidden="true"></span>
+
+          <div class="postcard-scene">
+            <div class="postcard" id="postcard">
+
+              <!-- FRONT OF POSTCARD -->
+              <div class="postcard__face postcard__face--front" id="postcardFront">
+                <div class="postcard__frame">
+                  <div class="postcard__front-copy">
+                    <p class="postcard__eyebrow">A love letter · No. <span data-fill="monthsaryCount">55</span></p>
+                    <p class="postcard__front-title"><span data-fill="monthsaryWord">Fifty-five</span><br>months of</p>
+                    <p class="postcard__front-script">you &amp; me <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg></p>
+                    <p class="postcard__front-note">for my favorite person, on our <span data-fill="monthsaryOrdinal">55th</span> monthsary</p>
+                    <span class="postcard__flip-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-refresh"/></svg> Tap to flip</span>
+                  </div>
+                  <div class="postcard__front-photo" aria-hidden="true">
+                    <figure class="mini-polaroid">
+                      <span class="tape tape--sage mini-polaroid__tape"></span>
+                      <!-- ✏️ OPTIONAL: swap this with a favorite photo of the two of you -->
+                      <img src="assets/photos/photo-2.svg" alt="" width="800" height="800">
+                      <figcaption>golden hour, always you</figcaption>
+                    </figure>
+                    <svg viewBox="0 0 120 160" class="postcard__front-flower"><use href="#icon-sprig"/></svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- BACK OF POSTCARD (THE LETTER) -->
+              <div class="postcard__face postcard__face--back" id="postcardBack">
+                <div class="postcard__back-inner">
+                  <aside class="postcard__postal" aria-label="Postage stamp and postmark">
+                    <div class="postcard__stamp">
+                      <svg id="stampSvg" viewBox="0 0 110 138" role="img" aria-label="Postage stamp: 34 months of love">
+                        <defs>
+                          <mask id="stampPerf" maskUnits="userSpaceOnUse" x="0" y="0" width="110" height="138">
+                            <rect width="110" height="138" fill="#fff"/>
+                            <rect x="4" y="4" width="102" height="130" fill="none" stroke="#000" stroke-width="9" stroke-dasharray="0 10.6" stroke-linecap="round"/>
+                          </mask>
+                        </defs>
+                        <g mask="url(#stampPerf)">
+                          <rect width="110" height="138" fill="#fbf2e1"/>
+                          <rect x="10" y="10" width="90" height="118" rx="2" fill="#f7e4d7" stroke="#b8656d" stroke-width="2"/>
+                          <rect x="15" y="15" width="80" height="108" fill="none" stroke="#b8656d" stroke-width="1" stroke-dasharray="2 3" opacity=".55"/>
+                          <text x="55" y="34" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="8" font-weight="700" letter-spacing="1.8" fill="#7c5a52">LOVE POST</text>
+                          <path d="M55 80C35 64 30 50 41 42c7-5 12 0 14 5 2-5 7-10 14-5 11 8 6 22-14 38z" fill="#cf7b7e"/>
+                          <text x="55" y="103" text-anchor="middle" font-family="'Dancing Script', cursive" font-size="27" font-weight="700" fill="#a74f5c"><tspan data-fill="monthsaryCount">55</tspan></text>
+                          <text x="55" y="117" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="6.8" font-weight="700" letter-spacing="1.5" fill="#7c5a52">MONTHS OF US</text>
+                        </g>
+                      </svg>
+                    </div>
+
+                    <div class="postcard__postmark">
+                      <svg id="postmarkSvg" viewBox="0 0 130 130" role="img" aria-label="Postmark: 34 months, 20 December 2026">
+                        <defs>
+                          <path id="postmarkArc" d="M65,65 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/>
+                        </defs>
+                        <circle cx="65" cy="65" r="55" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                        <circle cx="65" cy="65" r="37" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 3.5"/>
+                        <text font-family="Quicksand, sans-serif" font-size="9.4" font-weight="700" letter-spacing="2.1" fill="currentColor">
+                          <textPath href="#postmarkArc" startOffset="1%">• <tspan data-fill="monthsaryCount">55</tspan> MONTHS • OF US • <tspan data-fill="monthsaryCount">55</tspan> MONTHS </textPath>
+                        </text>
+                        <text x="65" y="64" text-anchor="middle" font-family="'Dancing Script', cursive" font-size="22" font-weight="700" fill="currentColor"><tspan data-fill="postmarkDay">20</tspan> <tspan data-fill="postmarkMonth">DEC</tspan></text>
+                        <text x="65" y="80" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="currentColor"><tspan data-fill="postmarkYear">2026</tspan></text>
+                        <path d="M12 58q7-5 14 0t14 0M10 68q7-5 14 0t14 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+                      </svg>
+                    </div>
+
+                    <div class="postcard__address" aria-hidden="true">
+                      <p class="postcard__address-label">Deliver to</p>
+                      <p class="postcard__address-name" data-fill="girlfriendName">My Love</p>
+                      <span class="postcard__address-line"></span>
+                      <span class="postcard__address-line"></span>
+                      <p class="postcard__address-note">somewhere cozy, with me</p>
+                    </div>
+                  </aside>
+
+                  <div class="postcard__message">
+                    <p class="postcard__greeting">My dearest <span data-fill="girlfriendName">My Love</span>,</p>
+                    <p>Happy <span data-fill="monthsaryOrdinal">55th</span> monthsary, my love. <span data-fill="monthsaryWord">Fifty-five</span> months with you have been the softest, brightest chapters of my life — and somehow, every day still feels like the beginning.</p>
+                    <p>Thank you for turning ordinary days into memories, for laughing at my silliest jokes, and for making everywhere feel like home simply because you’re there.</p>
+                    <p>Here’s to more slow mornings, long drives, midnight talks, and a lifetime of choosing each other. I’d fall for you all over again.</p>
+                    <p class="postcard__signoff">Always &amp; forever,<br><span class="postcard__signature" data-fill="yourName">Andre</span> <span class="postcard__signature-heart" aria-hidden="true">♥</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Invisible button on top of the postcard: makes it clickable + keyboard friendly -->
+            <button class="postcard__toggle" id="postcardToggle" type="button" aria-pressed="false" aria-label="Flip the postcard to read the letter"></button>
+          </div>
+
+          <p class="postcard-caption"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-refresh"/></svg> Click or tap the postcard to turn it over</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SCRAPBOOK PHOTO GALLERY -->
+    <section class="section section--memories container" id="memories" aria-labelledby="memoriesTitle">
+      <header class="section-head reveal">
+        <p class="section-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg> Saved moments, little treasures</p>
+        <h2 class="section-title" id="memoriesTitle">Our gallery of us</h2>
+        <p class="section-sub">Six snapshots from our story so far. Tap any photo to open the memory tucked behind it.</p>
+      </header>
+
+      <div class="gallery reveal">
+
+        <!-- ✏️ PHOTO 1 — Replace the image file, then edit the caption, date, alt text and longer note. -->
+        <article class="polaroid-wrap">
+          <button class="polaroid" type="button" aria-label="Open memory: Our first coffee date, March 2024">
+            <span class="tape tape--rose polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__photo">
+              <img src="assets/photos/photo-1.svg" alt="Illustration of two coffee cups and a croissant on a sunny café table" width="800" height="800" loading="lazy">
+              <span class="polaroid__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-expand"/></svg></span>
+            </span>
+            <span class="polaroid__caption">Our coffee date</span>
+            <span class="polaroid__date">March 2024</span>
+          </button>
+          <div class="polaroid__details" hidden>
+            <p class="polaroid__details-date">March 2024</p>
+            <p class="polaroid__details-note">Two cups, one long conversation, and the strange feeling that I’d known you forever. I still think of that morning whenever I pass a little café.</p>
+          </div>
+        </article>
+
+        <!-- ✏️ PHOTO 2 -->
+        <article class="polaroid-wrap">
+          <button class="polaroid" type="button" aria-label="Open memory: Golden hour walks, June 2024">
+            <span class="tape tape--sage polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__photo">
+              <img src="assets/photos/photo-2.svg" alt="Illustration of two people watching a golden sunset over a lake" width="800" height="800" loading="lazy">
+              <span class="polaroid__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-expand"/></svg></span>
+            </span>
+            <span class="polaroid__caption">Golden hour walks</span>
+            <span class="polaroid__date">June 2024</span>
+          </button>
+          <div class="polaroid__details" hidden>
+            <p class="polaroid__details-date">June 2024</p>
+            <p class="polaroid__details-note">You pulled me outside just to watch the sky turn pink — and somehow the sunset had competition. I’d follow you anywhere the evening light goes.</p>
+          </div>
+        </article>
+
+        <!-- ✏️ PHOTO 3 -->
+        <article class="polaroid-wrap">
+          <button class="polaroid" type="button" aria-label="Open memory: Our little picnic, August 2024">
+            <span class="tape tape--honey polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__photo">
+              <img src="assets/photos/photo-3.svg" alt="Illustration of a picnic blanket, basket and lemonade under a shady tree" width="800" height="800" loading="lazy">
+              <span class="polaroid__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-expand"/></svg></span>
+            </span>
+            <span class="polaroid__caption">Our little picnic</span>
+            <span class="polaroid__date">August 2024</span>
+          </button>
+          <div class="polaroid__details" hidden>
+            <p class="polaroid__details-date">August 2024</p>
+            <p class="polaroid__details-note">We packed too many snacks, forgot the forks, and laughed until our sides hurt. Somehow, it was still the most perfect picnic ever.</p>
+          </div>
+        </article>
+
+        <!-- ✏️ PHOTO 4 -->
+        <article class="polaroid-wrap">
+          <button class="polaroid" type="button" aria-label="Open memory: One umbrella, two of us, October 2024">
+            <span class="tape tape--sky polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__photo">
+              <img src="assets/photos/photo-4.svg" alt="Illustration of two people sharing a rose umbrella on a rainy street at dusk" width="800" height="800" loading="lazy">
+              <span class="polaroid__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-expand"/></svg></span>
+            </span>
+            <span class="polaroid__caption">One umbrella, two of us</span>
+            <span class="polaroid__date">October 2024</span>
+          </button>
+          <div class="polaroid__details" hidden>
+            <p class="polaroid__details-date">October 2024</p>
+            <p class="polaroid__details-note">One umbrella, two soaked shoulders, and not a single complaint. I’d get caught in the rain with you anytime.</p>
+          </div>
+        </article>
+
+        <!-- ✏️ PHOTO 5 -->
+        <article class="polaroid-wrap">
+          <button class="polaroid" type="button" aria-label="Open memory: Under the same stars, January 2025">
+            <span class="tape tape--berry polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__photo">
+              <img src="assets/photos/photo-5.svg" alt="Illustration of two people sitting under a starry night sky beside a glowing lantern" width="800" height="800" loading="lazy">
+              <span class="polaroid__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-expand"/></svg></span>
+            </span>
+            <span class="polaroid__caption">Under the same stars</span>
+            <span class="polaroid__date">January 2025</span>
+          </button>
+          <div class="polaroid__details" hidden>
+            <p class="polaroid__details-date">January 2025</p>
+            <p class="polaroid__details-note">We stayed out far too late counting constellations and making plans. Every wish I made that night was already sitting right next to me.</p>
+          </div>
+        </article>
+
+        <!-- ✏️ PHOTO 6 -->
+        <article class="polaroid-wrap">
+          <button class="polaroid" type="button" aria-label="Open memory: Home is wherever you are, Every day since">
+            <span class="tape tape--peach polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__photo">
+              <img src="assets/photos/photo-6.svg" alt="Illustration of a cozy cottage at dusk with glowing windows, flowers and heart-shaped chimney smoke" width="800" height="800" loading="lazy">
+              <span class="polaroid__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-expand"/></svg></span>
+            </span>
+            <span class="polaroid__caption">Home is wherever you are</span>
+            <span class="polaroid__date">Every day since</span>
+          </button>
+          <div class="polaroid__details" hidden>
+            <p class="polaroid__details-date">Every day since</p>
+            <p class="polaroid__details-note">It’s not really about the house or the garden. It’s the mugs on the windowsill, your laugh in the hallway — the way anywhere becomes home when you’re there.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. REASONS I LOVE YOU (flip-able sticky notes) -->
+    <section class="section section--rose" id="reasons" aria-labelledby="reasonsTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg> Just a few of a million</p>
+          <h2 class="section-title" id="reasonsTitle">Reasons I love you</h2>
+          <p class="section-sub">Little sticky notes for all the ways you make my heart smile. Tap one to unfold it.</p>
+        </header>
+
+        <div class="reasons-grid reveal">
+
+          <!-- ✏️ REASON 1 — Edit the text inside .reason__text (and the aria-label above it). -->
+          <button class="reason reason--rose" type="button" aria-pressed="false" aria-label="Reveal reason number 1">
+            <span class="reason__inner">
+              <span class="reason__face reason__face--front">
+                <span class="reason__number">No. 01</span>
+                <svg viewBox="0 0 24 24" class="reason__icon" aria-hidden="true"><use href="#icon-heart-outline"/></svg>
+                <span class="reason__cue">tap to unfold</span>
+              </span>
+              <span class="reason__face reason__face--back" aria-hidden="true">
+                <span class="reason__back-num">No. 01</span>
+                <span class="reason__text">You make ordinary days feel like little celebrations.</span>
+                <span class="reason__back-cue">tap to fold</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- ✏️ REASON 2 -->
+          <button class="reason reason--honey" type="button" aria-pressed="false" aria-label="Reveal reason number 2">
+            <span class="reason__inner">
+              <span class="reason__face reason__face--front">
+                <span class="reason__number">No. 02</span>
+                <svg viewBox="0 0 24 24" class="reason__icon" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+                <span class="reason__cue">tap to unfold</span>
+              </span>
+              <span class="reason__face reason__face--back" aria-hidden="true">
+                <span class="reason__back-num">No. 02</span>
+                <span class="reason__text">Your laugh is my favorite sound in the whole world.</span>
+                <span class="reason__back-cue">tap to fold</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- ✏️ REASON 3 -->
+          <button class="reason reason--sage" type="button" aria-pressed="false" aria-label="Reveal reason number 3">
+            <span class="reason__inner">
+              <span class="reason__face reason__face--front">
+                <span class="reason__number">No. 03</span>
+                <svg viewBox="0 0 24 24" class="reason__icon" aria-hidden="true"><use href="#icon-heart-outline"/></svg>
+                <span class="reason__cue">tap to unfold</span>
+              </span>
+              <span class="reason__face reason__face--back" aria-hidden="true">
+                <span class="reason__back-num">No. 03</span>
+                <span class="reason__text">You listen with your whole heart — and remember the smallest things.</span>
+                <span class="reason__back-cue">tap to fold</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- ✏️ REASON 4 -->
+          <button class="reason reason--peach" type="button" aria-pressed="false" aria-label="Reveal reason number 4">
+            <span class="reason__inner">
+              <span class="reason__face reason__face--front">
+                <span class="reason__number">No. 04</span>
+                <svg viewBox="0 0 24 24" class="reason__icon" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+                <span class="reason__cue">tap to unfold</span>
+              </span>
+              <span class="reason__face reason__face--back" aria-hidden="true">
+                <span class="reason__back-num">No. 04</span>
+                <span class="reason__text">You turn every wrong turn into an adventure worth telling.</span>
+                <span class="reason__back-cue">tap to fold</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- ✏️ REASON 5 -->
+          <button class="reason reason--lavender" type="button" aria-pressed="false" aria-label="Reveal reason number 5">
+            <span class="reason__inner">
+              <span class="reason__face reason__face--front">
+                <span class="reason__number">No. 05</span>
+                <svg viewBox="0 0 24 24" class="reason__icon" aria-hidden="true"><use href="#icon-heart-outline"/></svg>
+                <span class="reason__cue">tap to unfold</span>
+              </span>
+              <span class="reason__face reason__face--back" aria-hidden="true">
+                <span class="reason__back-num">No. 05</span>
+                <span class="reason__text">You make me want to be gentler, braver, and more myself.</span>
+                <span class="reason__back-cue">tap to fold</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- ✏️ REASON 6 -->
+          <button class="reason reason--sky" type="button" aria-pressed="false" aria-label="Reveal reason number 6">
+            <span class="reason__inner">
+              <span class="reason__face reason__face--front">
+                <span class="reason__number">No. 06</span>
+                <svg viewBox="0 0 24 24" class="reason__icon" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+                <span class="reason__cue">tap to unfold</span>
+              </span>
+              <span class="reason__face reason__face--back" aria-hidden="true">
+                <span class="reason__back-num">No. 06</span>
+                <span class="reason__text">Home isn’t a place. It’s wherever you are.</span>
+                <span class="reason__back-cue">tap to fold</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. "GO ON A DATE WITH ME?" TICKET (fun + interactive)
+         • "No" cycles through funny replies, shrinks away, and makes "Yes!" grow.
+         • "Yes!" swaps the question for a "Date Approved!" postcard + confetti.
+         ✏️ EDIT: the date & place come from SETTINGS.datePlan in script.js.
+         The funny "No" replies and reaction lines live in script.js (search for NO_TEXTS). -->
+    <section class="section section--date" id="date" aria-labelledby="dateTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg> One tiny, very important question</p>
+          <h2 class="section-title" id="dateTitle">Will you go on a date with me?</h2>
+          <p class="section-sub">No pressure at all… okay, maybe a little. Pick an answer below.</p>
+        </header>
+
+        <div class="date-ticket reveal">
+          <span class="tape tape--honey date-ticket__tape" aria-hidden="true"></span>
+
+          <!-- Decorative ticket stub -->
+          <div class="date-ticket__stub" aria-hidden="true">
+            <span class="date-ticket__stub-top">Date Night</span>
+            <svg class="date-ticket__stub-heart"><use href="#icon-heart"/></svg>
+            <span class="date-ticket__stub-mid">Admit Two</span>
+            <span class="date-ticket__stub-num" data-fill="monthsaryCount">55</span>
+            <span class="date-ticket__stub-bottom">monthsary edition</span>
+          </div>
+
+          <div class="date-ticket__body">
+            <!-- QUESTION STATE -->
+            <div class="date-ask" id="dateAsk">
+              <p class="date-ticket__label">One (1) very important question</p>
+              <h3 class="date-ticket__question">Will you go on a <span data-fill="monthsaryOrdinal">55th</span> monthsary date with me?</h3>
+              <p class="date-ticket__plan">
+                <span class="date-ticket__plan-label">Date &amp; place</span>
+                <span class="date-ticket__plan-value" data-fill="datePlan">Dinner &amp; coffee this weekend</span>
+              </p>
+
+              <p class="date-ask__reaction" id="dateReaction" aria-live="polite">Pick one… (I already know your answer 💗)</p>
+
+              <div class="date-ask__actions">
+                <button type="button" class="btn btn--primary date-yes" id="dateYes">Yes! 💗</button>
+                <button type="button" class="btn btn--soft date-no" id="dateNo">No</button>
+              </div>
+            </div>
+
+            <!-- APPROVED STATE (hidden until she says yes) -->
+            <div class="date-approved" id="dateApproved" hidden>
+              <span class="date-approved__stamp" aria-hidden="true">Date<br>Approved</span>
+              <p class="date-ticket__label">Officially stamped &amp; sealed</p>
+              <h3 class="date-ticket__question">Date Approved! 🎉</h3>
+              <p class="date-approved__plan"><span data-fill="datePlan">Dinner &amp; coffee this weekend</span></p>
+              <p class="date-approved__msg">Can’t wait to see you, <span data-fill="girlfriendName">My Love</span>! 💗</p>
+              <button type="button" class="btn btn--soft" id="dateCelebrate">Celebrate again 🎊</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CLOSING NOTE + STAMP -->
+    <section class="section section--closing container" id="always" aria-labelledby="closingTitle">
+      <div class="closing reveal">
+        <span class="tape tape--rose closing__tape" aria-hidden="true"></span>
+        <svg viewBox="0 0 120 160" class="closing__sprig" aria-hidden="true"><use href="#icon-sprig"/></svg>
+
+        <!-- Round "sealed with love" stamp -->
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 150 150">
+            <defs>
+              <path id="sealArc" d="M75,75 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0"/>
+            </defs>
+            <circle cx="75" cy="75" r="70" fill="#fbf0e2" stroke="currentColor" stroke-width="2.6"/>
+            <circle cx="75" cy="75" r="63" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+            <circle cx="75" cy="75" r="42" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <text font-family="Quicksand, sans-serif" font-size="8.8" font-weight="700" letter-spacing="1.3" fill="currentColor">
+              <textPath href="#sealArc" startOffset="1%">SEALED WITH LOVE • <tspan data-fill="monthsaryCount">55</tspan> MONTHS • ALWAYS &amp; FOREVER • </textPath>
+            </text>
+            <text x="75" y="83" text-anchor="middle" font-family="'Dancing Script', cursive" font-size="38" font-weight="700" fill="currentColor"><tspan data-fill="monthsaryCount">55</tspan></text>
+            <text x="75" y="98" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="6.4" font-weight="700" letter-spacing="1.5" fill="currentColor">MONTHS OF US</text>
+            <path d="M60 50c-5-4-8-7-6-11 2-3 5-1 6 1 1-2 4-4 6-1 2 4-1 7-6 11z" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <p class="section-kicker closing__kicker">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+          And so, to be continued…
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+        </p>
+        <h2 class="section-title closing__title" id="closingTitle">
+          Here’s to forever,<br>
+          <span class="accent-wrap">
+            <span class="accent-script accent-script--light" data-fill="girlfriendName">My Love</span>
+            <svg class="scribble" viewBox="0 0 240 18" preserveAspectRatio="none" aria-hidden="true"><path d="M5 11C48 3 86 16 126 8S198 3 235 10"/></svg>
+          </span>.
+        </h2>
+
+        <!-- ✏️ EDIT: closing note -->
+        <p class="closing__text">
+          Thank you for being my favorite hello, my safest place, and my best what-if come true. Every month with you has taught my heart a little more about what love is supposed to feel like.
+        </p>
+        <p class="closing__text closing__text--small">
+          No matter how many months we count, I’d still pick you — again, and again, and again.
+        </p>
+
+        <p class="closing__signature">
+          Always yours,<br>
+          <span class="closing__name" data-fill="yourName">Andre</span>
+          <span class="closing__signature-heart" aria-hidden="true">♥</span>
+        </p>
+
+        <button class="btn btn--primary closing__btn" id="loveButton" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-heart"/></svg>
+          <span>Send a little love</span>
+        </button>
+        <p class="closing__hint">(psst — press the button for a tiny celebration)</p>
+      </div>
+    </section>
+
+    <!-- Footer + quick personalization guide for the maker -->
+    <footer class="footer container">
+      <p class="footer__line">Made with love, a little paper, and a lot of code. <span aria-hidden="true">♥</span></p>
+      <p class="footer__small">Our little scrapbook · <span data-fill="monthsaryCount">55</span> months &amp; counting</p>
+
+      <details class="maker-note">
+        <summary>For the maker: how to make this scrapbook yours</summary>
+        <div class="maker-note__body">
+          <ol>
+            <li><strong>Names, date, month count &amp; date plan:</strong> open <code>script.js</code> and edit the <code>SETTINGS</code> block at the very top.</li>
+            <li><strong>Your own photos:</strong> put square photos in <code>assets/photos/</code>, then change the image <code>src</code> in <code>index.html</code>. Search for <code>PHOTO 1</code> to <code>PHOTO 6</code> — each caption, date, longer note and alt description sits right beside its photo. The postcard photo is marked <code>OPTIONAL</code>.</li>
+            <li><strong>Your song:</strong> replace <code>assets/music/our-song.mp3</code> with your own MP3 (same filename), or change <code>songSrc</code> in <code>SETTINGS</code>.</li>
+            <li><strong>Your words:</strong> edit the postcard letter, sticky-note reasons and closing note straight from <code>index.html</code> — look for the ✏️ comments. The funny “No” replies on the date ticket live in <code>script.js</code> (search for <code>NO_TEXTS</code>).</li>
+          </ol>
+          <p class="maker-note__tip">To view it, just double-click <code>index.html</code>. No installing or coding needed.</p>
+        </div>
+      </details>
+    </footer>
+  </main>
+
+  <!-- ==========================================================
+       MEMORY LIGHTBOX (opens when a polaroid is clicked)
+       ========================================================== -->
+  <dialog class="memory-dialog" id="memoryDialog" aria-labelledby="memoryTitle">
+    <div class="memory-dialog__card">
+      <button class="memory-dialog__close" id="memoryClose" type="button" aria-label="Close this memory">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <figure class="memory-dialog__photo-wrap">
+        <div class="memory-dialog__photo">
+          <img id="memoryImage" src="assets/photos/photo-1.svg" alt="" width="800" height="800">
+        </div>
+        <figcaption class="memory-dialog__ribbon">a memory worth keeping</figcaption>
+      </figure>
+      <div class="memory-dialog__copy">
+        <p class="memory-dialog__date" id="memoryDate">March 2024</p>
+        <h3 class="memory-dialog__title" id="memoryTitle">Our first coffee date</h3>
+        <p class="memory-dialog__note" id="memoryNote"></p>
+        <p class="memory-dialog__hand">— saved in our little scrapbook</p>
+        <button class="btn btn--soft memory-dialog__btn" id="memoryBack" type="button">Back to the scrapbook</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ==========================================================
+       6. MUSIC TOGGLE (bottom-right corner)
+       ========================================================== -->
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play our song">
+    <svg viewBox="0 0 24 24" class="music-toggle__icon music-toggle__icon--play" aria-hidden="true"><use href="#icon-music"/></svg>
+    <svg viewBox="0 0 24 24" class="music-toggle__icon music-toggle__icon--pause" aria-hidden="true"><use href="#icon-pause"/></svg>
+    <span class="music-toggle__tooltip" id="musicTooltip" aria-hidden="true">Play our song</span>
+  </button>
+  <!-- The song is loaded from SETTINGS.songSrc in script.js. It only plays when the button is clicked. -->
+  <audio id="ourSong" loop preload="none"></audio>
+
+  <!-- Gentle floating hearts / confetti appear here -->
+  <div class="celebration-layer" id="celebrationLayer" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
