@@ -29,7 +29,7 @@ const SETTINGS = {
   songSrc: "assets/music/with-a-smile.mp3",
 
   // What you have planned for your date (appears on the "A date?" ticket)
-  datePlan: "Dinner & coffee this weekend"
+  datePlan: "Dinner & coffee on December 21st"
 };
 
 /* --------------------------------------------------------------------------
@@ -644,22 +644,22 @@ function setupCelebration() {
    -------------------------------------------------------------------------- */
 // ✏️ EDIT: what the "No" button says on each click, in order.
 const NO_TEXTS = [
-  "Are you sure?",
-  "Really sure? 🥺",
-  "Think again!",
-  "You're breaking my heart...",
+  "seryuso?",
+  "waya na gjud? 🥺",
+  "isipaaaaaaa!",
+  "lab pls?...",
   "Last chance!",
-  "Okay, I'm pressing Yes for you 😤"
+  "YESSSS!!!!!!!!!!!!!!!!!!!😤"
 ];
 
 // ✏️ EDIT: the reaction line above the buttons on each "No" click, in order.
 const NO_REACTIONS = [
-  "Wait… really? 🥺",
-  "Hmm, that “No” button looks a little slippery…",
-  "Are you suuure? 💔",
-  "My heart just did a little flip 😭",
-  "Last chance to change your mind! 🙏",
-  "Aww, you leave me no choice… 💘"
+  "huyyy huyat....seryusooo? 🥺",
+  "nah kalainnnn huhu, isa paaaa!",
+  "sakiters na ha💔",
+  "let be there light in your heart hahahaha",
+  "aynaaaaa, d mo nak love?",
+  "ahh bahala kw ako rakn kw sundoon saijo...💘"
 ];
 
 const YES_BASE_REM = 0.92; // starting text size of the "Yes!" button
