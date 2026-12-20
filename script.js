@@ -714,8 +714,13 @@ function setupDateInvite() {
     // Every click makes "Yes!" bigger (font size + padding), up to a limit.
     noCount += 1;
     const growth = Math.min(noCount, YES_MAX_GROWTH);
-    yesButton.style.fontSize = `${YES_BASE_REM + YES_GROWTH_REM * growth}rem`;
-    yesButton.style.padding = `${1 + 0.14 * growth}rem ${2 + 0.28 * growth}rem`;
+    const isSmallScreen = window.innerWidth <= 520;
+    const sizeBoost = isSmallScreen ? 0.08 : YES_GROWTH_REM;
+    const padYBoost = isSmallScreen ? 0.1 : 0.14;
+    const padXBoost = isSmallScreen ? 0.16 : 0.28;
+    const maxFont = isSmallScreen ? 1.35 : 1.7;
+    yesButton.style.fontSize = `${Math.min(maxFont, YES_BASE_REM + sizeBoost * growth)}rem`;
+    yesButton.style.padding = `${1 + padYBoost * growth}rem ${Math.min(isSmallScreen ? 1.6 : 3.7, 2 + padXBoost * growth)}rem`;
 
     if (!reduceMotion.matches) {
       replayAnimation(yesButton, "is-popping");
