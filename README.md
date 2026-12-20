@@ -21,7 +21,7 @@ const SETTINGS = {
   yourName: "Andre",                         // your name
   startDate: "2022-04-21T00:00:00",          // the day your story began
   monthsaryCount: "auto",                    // "auto" counts the months since startDate
-  songSrc: "assets/music/with-a-smile-instrumental.mp3",      // your song
+  songSrc: "assets/music/with-a-smile.mp3",      // your song
   datePlan: "Dinner & coffee this weekend"   // what you have planned for your date
 };
 ```
@@ -84,10 +84,10 @@ The front of the flip postcard has one optional photo in `.mini-polaroid`
 swap its `src` and `alt` if you want a different picture there. It is hidden on
 small phones where the postcard front is a single centered column.
 
-### 4. Your song — `assets/music/with-a-smile-instrumental.mp3`
+### 4. Your song — `assets/music/with-a-smile.mp3`
 
-- The scrapbook is set to play **"With a Smile" by Eraserheads (instrumental, no lyrics)** from
-  `assets/music/with-a-smile-instrumental.mp3`, so the corner music button works out of the box.
+- The scrapbook is set to play **"With a Smile" by Eraserheads** from
+  `assets/music/with-a-smile.mp3`, so the corner music button works out of the box.
 - To use your own song, simply replace that file with your MP3 **keeping the same
   filename** — or change `songSrc` in `SETTINGS` to another path.
 - The song never autoplays. The corner button plays/pauses it on loop at a gentle
@@ -116,7 +116,7 @@ The file is split into numbered sections that follow the page from top to bottom
 | `style.css` | Theme colours, layout, animations, responsive/mobile styles |
 | `script.js` | `SETTINGS`, live counter, envelope intro, postcard & note flips, memory lightbox, date-ticket game, music toggle, hearts & confetti |
 | `assets/photos/photo-1.svg` … `photo-6.svg` | Placeholder illustrations — swap for your own photos |
-| `assets/music/with-a-smile-instrumental.mp3` | "With a Smile" (Eraserheads) instrumental — swap for your own song |
+| `assets/music/with-a-smile.mp3` | "With a Smile" by Eraserheads — swap for your own song |
 | `README.md` | This guide |
 
 ### Interactive features
